@@ -1,0 +1,11 @@
+.env
+.env.*
+*.key
+*.keytab
+*.p12
+*.pfx
+*.jks
+*.secret
+*.pcap
+*.pcapng
+__pycache__/

@@ -1,0 +1,288 @@
+dn: ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: organizationalUnit
+ou: usuarios
+
+dn: ou=grupos,dc=fernandez,dc=arali,dc=test
+objectClass: organizationalUnit
+ou: grupos
+
+dn: cn=ventas,ou=grupos,dc=fernandez,dc=arali,dc=test
+objectClass: posixGroup
+cn: ventas
+gidNumber: 10000
+
+dn: cn=finanzas,ou=grupos,dc=fernandez,dc=arali,dc=test
+objectClass: posixGroup
+cn: finanzas
+gidNumber: 10001
+
+dn: cn=ti,ou=grupos,dc=fernandez,dc=arali,dc=test
+objectClass: posixGroup
+cn: ti
+gidNumber: 10002
+
+dn: cn=externos,ou=grupos,dc=fernandez,dc=arali,dc=test
+objectClass: posixGroup
+cn: externos
+gidNumber: 10003
+
+dn: uid=ana.rojas,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: ana.rojas
+cn: Ana Rojas
+givenName: Ana
+sn: Rojas
+uidNumber: 10000
+gidNumber: 10000
+homeDirectory: /home/ana.rojas
+loginShell: /bin/bash
+
+dn: uid=luis.mora,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: luis.mora
+cn: Luis Mora
+givenName: Luis
+sn: Mora
+uidNumber: 10001
+gidNumber: 10000
+homeDirectory: /home/luis.mora
+loginShell: /bin/bash
+
+dn: uid=sofia.vargas,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: sofia.vargas
+cn:: U29mw61hIFZhcmdhcw==
+givenName:: U29mw61h
+sn: Vargas
+uidNumber: 10002
+gidNumber: 10000
+homeDirectory: /home/sofia.vargas
+loginShell: /bin/bash
+
+dn: uid=maria.castillo,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: maria.castillo
+cn:: TWFyw61hIENhc3RpbGxv
+givenName:: TWFyw61h
+sn: Castillo
+uidNumber: 10003
+gidNumber: 10001
+homeDirectory: /home/maria.castillo
+loginShell: /bin/bash
+
+dn: uid=carlos.solis,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: carlos.solis
+cn: Carlos Solis
+givenName: Carlos
+sn: Solis
+uidNumber: 10004
+gidNumber: 10001
+homeDirectory: /home/carlos.solis
+loginShell: /bin/bash
+
+dn: uid=diego.araya,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: diego.araya
+cn: Diego Araya
+givenName: Diego
+sn: Araya
+uidNumber: 10005
+gidNumber: 10002
+homeDirectory: /home/diego.araya
+loginShell: /bin/bash
+
+dn: uid=elena.quesada,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: elena.quesada
+cn: Elena Quesada
+givenName: Elena
+sn: Quesada
+uidNumber: 10006
+gidNumber: 10002
+homeDirectory: /home/elena.quesada
+loginShell: /bin/bash
+
+dn: uid=pablo.jimenez,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: pablo.jimenez
+cn:: UGFibG8gSmltw6luZXo=
+givenName: Pablo
+sn:: Smltw6luZXo=
+uidNumber: 10007
+gidNumber: 10003
+homeDirectory: /home/pablo.jimenez
+loginShell: /bin/bash
+
+dn: uid=derri.fernandez,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: derri.fernandez
+cn:: RGVycmkgRmVybsOhbmRleg==
+givenName: Derri
+sn:: RmVybsOhbmRleg==
+uidNumber: 10008
+gidNumber: 10002
+homeDirectory: /home/derri.fernandez
+loginShell: /bin/bash
+
+dn: uid=ventas.demo01,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: ventas.demo01
+cn: Demo Ventas 01
+givenName: Demo
+sn: Ventas 01
+uidNumber: 10009
+gidNumber: 10000
+homeDirectory: /home/ventas.demo01
+loginShell: /bin/bash
+
+dn: uid=ventas.demo02,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: ventas.demo02
+cn: Demo Ventas 02
+givenName: Demo
+sn: Ventas 02
+uidNumber: 10010
+gidNumber: 10000
+homeDirectory: /home/ventas.demo02
+loginShell: /bin/bash
+
+dn: uid=ventas.demo03,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: ventas.demo03
+cn: Demo Ventas 03
+givenName: Demo
+sn: Ventas 03
+uidNumber: 10011
+gidNumber: 10000
+homeDirectory: /home/ventas.demo03
+loginShell: /bin/bash
+
+dn: uid=finanzas.demo01,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: finanzas.demo01
+cn: Demo Finanzas 01
+givenName: Demo
+sn: Finanzas 01
+uidNumber: 10012
+gidNumber: 10001
+homeDirectory: /home/finanzas.demo01
+loginShell: /bin/bash
+
+dn: uid=finanzas.demo02,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: finanzas.demo02
+cn: Demo Finanzas 02
+givenName: Demo
+sn: Finanzas 02
+uidNumber: 10013
+gidNumber: 10001
+homeDirectory: /home/finanzas.demo02
+loginShell: /bin/bash
+
+dn: uid=finanzas.demo03,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: finanzas.demo03
+cn: Demo Finanzas 03
+givenName: Demo
+sn: Finanzas 03
+uidNumber: 10014
+gidNumber: 10001
+homeDirectory: /home/finanzas.demo03
+loginShell: /bin/bash
+
+dn: uid=ti.demo01,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: ti.demo01
+cn: Demo TI 01
+givenName: Demo
+sn: TI 01
+uidNumber: 10015
+gidNumber: 10002
+homeDirectory: /home/ti.demo01
+loginShell: /bin/bash
+
+dn: uid=ti.demo02,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: ti.demo02
+cn: Demo TI 02
+givenName: Demo
+sn: TI 02
+uidNumber: 10016
+gidNumber: 10002
+homeDirectory: /home/ti.demo02
+loginShell: /bin/bash
+
+dn: uid=externos.demo01,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: externos.demo01
+cn: Demo Externos 01
+givenName: Demo
+sn: Externos 01
+uidNumber: 10017
+gidNumber: 10003
+homeDirectory: /home/externos.demo01
+loginShell: /bin/bash
+
+dn: uid=externos.demo02,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: externos.demo02
+cn: Demo Externos 02
+givenName: Demo
+sn: Externos 02
+uidNumber: 10018
+gidNumber: 10003
+homeDirectory: /home/externos.demo02
+loginShell: /bin/bash
+
+dn: uid=externos.demo03,ou=usuarios,dc=fernandez,dc=arali,dc=test
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: externos.demo03
+cn: Demo Externos 03
+givenName: Demo
+sn: Externos 03
+uidNumber: 10019
+gidNumber: 10003
+homeDirectory: /home/externos.demo03
+loginShell: /bin/bash
+

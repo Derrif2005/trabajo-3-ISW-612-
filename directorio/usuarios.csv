@@ -1,0 +1,21 @@
+uid,nombre,apellido,uid_number,grupo
+ana.rojas,Ana,Rojas,10000,ventas
+luis.mora,Luis,Mora,10001,ventas
+sofia.vargas,Sofía,Vargas,10002,ventas
+maria.castillo,María,Castillo,10003,finanzas
+carlos.solis,Carlos,Solis,10004,finanzas
+diego.araya,Diego,Araya,10005,ti
+elena.quesada,Elena,Quesada,10006,ti
+pablo.jimenez,Pablo,Jiménez,10007,externos
+derri.fernandez,Derri,Fernández,10008,ti
+ventas.demo01,Demo,Ventas 01,10009,ventas
+ventas.demo02,Demo,Ventas 02,10010,ventas
+ventas.demo03,Demo,Ventas 03,10011,ventas
+finanzas.demo01,Demo,Finanzas 01,10012,finanzas
+finanzas.demo02,Demo,Finanzas 02,10013,finanzas
+finanzas.demo03,Demo,Finanzas 03,10014,finanzas
+ti.demo01,Demo,TI 01,10015,ti
+ti.demo02,Demo,TI 02,10016,ti
+externos.demo01,Demo,Externos 01,10017,externos
+externos.demo02,Demo,Externos 02,10018,externos
+externos.demo03,Demo,Externos 03,10019,externos
