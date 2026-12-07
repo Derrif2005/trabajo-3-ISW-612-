@@ -9,3 +9,18 @@
 *.pcap
 *.pcapng
 __pycache__/
+
+# Archivos privados y temporales
+~$*
+*.pem
+*.ppk
+*.keystore
+*.der
+*.pkcs12
+*.secrets
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+authorized_keys
+known_hosts
